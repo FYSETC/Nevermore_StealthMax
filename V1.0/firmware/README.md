@@ -1,4 +1,4 @@
-# flash fireware
+# flash firmware
 * **Step 1:** \
 Hold down the BOOTSEL button on the Pico W and connect it to your PC via USB; the PC will automatically open the drive folder.
 <p align="center">
@@ -6,7 +6,7 @@ Hold down the BOOTSEL button on the Pico W and connect it to your PC via USB; th
 </p>
 
 * **Step 2:** \
-Copy the `picowota_ota-nevermore-controller_pico_w.uf2` firmware file to the RP1-RP2 directory.
+Copy the `picowota_ota-nevermore-controller_pico_w.uf2` firmware file to the RP1-RP2 directory. The download link for the firmware is https://github.com/SanaaHamel/nevermore-controller/releases/download/v1.0/picowota_ota-nevermore-controller_pico_w.uf2
 
 # install nevermore
  Use the following command to install nevermore:
@@ -51,9 +51,6 @@ After updating the ID and restarting Klipper, you can view the status of the Nev
 You can use the following test commands.
 
 ```shell
-SET_FAN_SPEED FAN=nevermore_fan SPEED=0.4
-SET_LED LED=nevermore RED=1 GREEN=0 BLUE=0   # Modify the value of led_chain_count in the configuration file.
-NEVERMORE_VENT_SERVO_SET PERCENT=1  
-NEVERMORE_VENT_SERVO_SET PERCENT=0.1 
+SET_FAN_SPEED FAN=nevermore_fan SPEED=0.5
 ```
 
